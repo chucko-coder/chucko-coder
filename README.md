@@ -1,5 +1,4 @@
-## Hi there 👋
-
+# About me
 <!--
 **chucko-coder/chucko-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
