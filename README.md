@@ -1,5 +1,5 @@
 # About me
-<!--
+
 **chucko-coder/chucko-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
@@ -10,4 +10,4 @@ Here are some ideas to get you started:
 - 🤔 I’m looking for help with nothing at the moment, but I'm sure as my course progresses I'll have a list
 - 💬 Ask me about my dogs
 - ⚡ Fun fact: I like being boring
--->
+
